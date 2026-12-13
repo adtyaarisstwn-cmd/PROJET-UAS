@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda - Sistem Informasi Pendaftaran Seminar & Webinar</title>
+    <!-- Font Google Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Ikon Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- CSS Utama -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigasi Utama -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span>Semina<strong>Hub</strong></span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html" class="active">Home</a>
+                <a href="seminar.html">Daftar Seminar</a>
+                <a href="jadwal.html">Jadwal</a>
+                <a href="narasumber.html">Narasumber</a>
+                <a href="index.html#kontak">Kontak</a>
+                <a href="pendaftaran.html" class="btn-nav">Daftar Sekarang</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="badge-hero"><i class="fa-solid fa-calendar-check"></i> Portal Resmi Event Akademik & Teknologi</span>
+                <h1>Tingkatkan Kompetensi Melalui Seminar & Webinar Nasional</h1>
+                <p>Sistem Informasi Pendaftaran Seminar dan Webinar memudahkan mahasiswa dan umum untuk mendapatkan informasi jadwal kegiatan terkini, profil narasumber ahli, serta pendaftaran online yang cepat dan terintegrasi.</p>
+                <div class="hero-buttons">
+                    <a href="pendaftaran.html" class="btn btn-primary"><i class="fa-solid fa-pen-to-square"></i> Daftar Sekarang</a>
+                    <a href="seminar.html" class="btn btn-outline-light"><i class="fa-solid fa-magnifying-glass"></i> Jelajahi Seminar</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3>6+</h3>
+                        <span>Event Aktif</span>
+                    </div>
+                    <div class="stat-item">
+                        <h3>100%</h3>
+                        <span>E-Sertifikat</span>
+                    </div>
+                    <div class="stat-item">
+                        <h3>Gratis</h3>
+                        <span>Akses Mahasiswa</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80" alt="Suasana Seminar Nasional">
+            </div>
+        </div>
+    </section>
+
+    <!-- Keunggulan Platform -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Mengapa Mengikuti Kegiatan Kami?</h2>
+                <p>Dirancang untuk mendukung pengembangan wawasan akademik, karier, dan keterampilan praktis.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                    <h3>Materi Relevan Industri</h3>
+                    <p>Topik seminar disusun sesuai perkembangan teknologi, bisnis digital, dan kebutuhan dunia kerja saat ini.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-user-tie"></i></div>
+                    <h3>Narasumber Praktisi & Akademisi</h3>
+                    <p>Dibawakan langsung oleh pembicara berpengalaman dari perusahaan teknologi dan perguruan tinggi.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-certificate"></i></div>
+                    <h3>Bukti Registrasi Otomatis</h3>
+                    <p>Pendaftaran cepat secara daring dengan nomor registrasi otomatis yang dapat langsung dicetak.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seminar Unggulan -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header-flex">
+                <div>
+                    <h2>Seminar & Webinar Unggulan</h2>
+                    <p>Pilihan kegiatan paling diminati bulan ini yang terbuka untuk pendaftaran.</p>
+                </div>
+                <a href="seminar.html" class="btn btn-outline">Lihat Semua Seminar <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <!-- Kontainer diisi otomatis oleh JavaScript dari data.js -->
+            <div class="card-grid" id="featuredSeminars"></div>
+        </div>
+    </section>
+
+    <!-- Modal Detail Seminar -->
+    <div class="modal-overlay" id="detailModal">
+        <div class="modal-box">
+            <button class="modal-close" id="closeModal" aria-label="Tutup">&times;</button>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <!-- Footer & Kontak -->
+    <footer class="footer" id="kontak">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="logo footer-logo">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <span>Semina<strong>Hub</strong></span>
+                </a>
+                <p>Sistem Informasi Pendaftaran Seminar dan Webinar resmi untuk mendukung kegiatan ilmiah, pelatihan, dan pengembangan diri mahasiswa.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navigasi Cepat</h4>
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="seminar.html">Daftar Seminar</a></li>
+                    <li><a href="jadwal.html">Jadwal Kegiatan</a></li>
+                    <li><a href="narasumber.html">Profil Narasumber</a></li>
+                    <li><a href="pendaftaran.html">Formulir Pendaftaran</a></li>
+                    <li><a href="konfirmasi.html">Cek Bukti Pendaftaran</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Hubungi Panitia</h4>
+                <ul class="contact-list">
+                    <li><i class="fa-solid fa-location-dot"></i> Gedung Auditorium Utama Lt. 2, Kampus Terpadu</li>
+                    <li><i class="fa-solid fa-envelope"></i> sekretariat@seminahub.ac.id</li>
+                    <li><i class="fa-brands fa-whatsapp"></i> +62 812-3456-7890</li>
+                    <li><i class="fa-solid fa-clock"></i> Senin - Jumat, 08.00 - 16.00 WIB</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Sistem Informasi Pendaftaran Seminar dan Webinar (SeminaHub). Project UAS Pemrograman Web.</p>
+        </div>
+    </footer>
+
+    <!-- Script Data dan Logika -->
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

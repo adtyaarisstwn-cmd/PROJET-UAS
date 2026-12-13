@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Konfirmasi Pendaftaran - Sistem Informasi Pendaftaran Seminar & Webinar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigasi Utama (Disembunyikan saat print) -->
+    <header class="navbar no-print">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span>Semina<strong>Hub</strong></span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="seminar.html">Daftar Seminar</a>
+                <a href="jadwal.html">Jadwal</a>
+                <a href="narasumber.html">Narasumber</a>
+                <a href="index.html#kontak">Kontak</a>
+                <a href="pendaftaran.html" class="btn-nav">Daftar Lagi</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Konten Bukti Pendaftaran -->
+    <section class="section">
+        <div class="container confirmation-container">
+            <!-- Notifikasi Berhasil -->
+            <div class="success-banner no-print" id="successBanner">
+                <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
+                <div>
+                    <h2>Pendaftaran Berhasil Disimpan!</h2>
+                    <p>Terima kasih telah mendaftar. Simpan atau cetak bukti registrasi resmi di bawah ini sebagai syarat masuk/akses kegiatan.</p>
+                </div>
+            </div>
+
+            <!-- Kartu Bukti Registrasi (Area Cetak) -->
+            <div class="ticket-card" id="printableTicket">
+                <div class="ticket-header">
+                    <div class="ticket-brand">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <div>
+                            <h3>SeminaHub</h3>
+                            <span>Panitia Pelaksana Seminar & Webinar Resmi</span>
+                        </div>
+                    </div>
+                    <div class="ticket-reg-box">
+                        <small>NOMOR REGISTRASI</small>
+                        <strong id="regNumber">REG-000000</strong>
+                    </div>
+                </div>
+
+                <div class="ticket-body">
+                    <h4 class="ticket-section-title">BUKTI PENDAFTARAN PESERTA</h4>
+                    <table class="ticket-table">
+                        <tr>
+                            <th>Nama Lengkap</th>
+                            <td id="confNama">-</td>
+                        </tr>
+                        <tr>
+                            <th>NIM</th>
+                            <td id="confNim">-</td>
+                        </tr>
+                        <tr>
+                            <th>Email</th>
+                            <td id="confEmail">-</td>
+                        </tr>
+                        <tr>
+                            <th>Nomor WhatsApp</th>
+                            <td id="confWhatsapp">-</td>
+                        </tr>
+                        <tr>
+                            <th>Asal Universitas</th>
+                            <td id="confUniversitas">-</td>
+                        </tr>
+                        <tr>
+                            <th>Kegiatan Terdaftar</th>
+                            <td id="confSeminar" class="highlight-text">-</td>
+                        </tr>
+                        <tr>
+                            <th>Jadwal & Lokasi</th>
+                            <td id="confJadwal">-</td>
+                        </tr>
+                        <tr>
+                            <th>Metode Keikutsertaan</th>
+                            <td><span class="badge-method" id="confMetode">-</span></td>
+                        </tr>
+                        <tr>
+                            <th>Waktu Pendaftaran</th>
+                            <td id="confWaktu">-</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="ticket-footer">
+                    <p>* Bukti pendaftaran ini sah dan diterbitkan secara otomatis oleh sistem. Tunjukkan nomor registrasi ini kepada panitia saat registrasi ulang atau join sesi webinar.</p>
+                </div>
+            </div>
+
+            <!-- Tombol Aksi -->
+            <div class="confirmation-actions no-print">
+                <button onclick="window.print()" class="btn btn-primary">
+                    <i class="fa-solid fa-print"></i> Cetak Bukti Pendaftaran
+                </button>
+                <a href="pendaftaran.html" class="btn btn-outline">
+                    <i class="fa-solid fa-plus"></i> Daftarkan Peserta Lain
+                </a>
+                <a href="index.html" class="btn btn-light">
+                    <i class="fa-solid fa-house"></i> Kembali ke Beranda
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Disembunyikan saat print) -->
+    <footer class="footer no-print">
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Sistem Informasi Pendaftaran Seminar dan Webinar (SeminaHub). Project UAS Pemrograman Web.</p>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
